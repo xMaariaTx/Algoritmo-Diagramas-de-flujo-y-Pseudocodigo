@@ -5,7 +5,6 @@ Práctica del módulo Entornos, programación y procesos, centrada en los fundam
 El objetivo es trabajar la lógica de programación y aprender a estructurar soluciones antes de traducirlas a un lenguaje de programación.
 
 ## 🎯 Objetivos
-
 - Comprender el funcionamiento de los algoritmos.
 - Trabajar la entrada y salida de datos.
 - Utilizar variables, constantes, contadores y acumuladores.
@@ -16,7 +15,6 @@ El objetivo es trabajar la lógica de programación y aprender a estructurar sol
 - Resolver problemas mediante pseudocódigo.
 
 ## 📚 Conceptos trabajados
-
 | Concepto | Descripción |
 |---|---|
 | `READ` / `WRITE` | Entrada y salida de datos. |
@@ -32,7 +30,6 @@ El objetivo es trabajar la lógica de programación y aprender a estructurar sol
 ---
 
 ## 📝 Actividad 1.1 - Pseudocódigo
-
 Resolución de ejercicios mediante pseudocódigo para trabajar las estructuras básicas de programación.
 
 | Ejercicio | Descripción |
@@ -47,7 +44,6 @@ Resolución de ejercicios mediante pseudocódigo para trabajar las estructuras b
 | 1.8 | Dibujar un triángulo rectángulo utilizando bucles anidados. |
 
 ## 🔀 Actividad 1.2 - Diagramas de flujo
-
 Representación gráfica de los algoritmos de los ejercicios seleccionados, mostrando el flujo de ejecución, las decisiones y las operaciones.
 
 | Ejercicio | Descripción |
@@ -61,7 +57,6 @@ Representación gráfica de los algoritmos de los ejercicios seleccionados, most
 ---
 
 ## ⭐ Ampliación
-
 Ejercicios adicionales para profundizar en la lógica algorítmica y el procesamiento de datos.
 
 | Ejercicio | Descripción |
@@ -75,40 +70,6 @@ Ejercicios adicionales para profundizar en la lógica algorítmica y el procesam
 - Meses de 30 días: abril, junio, septiembre y noviembre.
 - Meses de 31 días: enero, marzo, mayo, julio, agosto, octubre y diciembre.
 - Febrero: hasta 29 días.
-
----
-
-## 📂 Estructura del repositorio
-
-```text
-0487-Algoritmia-Diagramas-Pseudocodigo/
-│
-├── README.md
-│
-├── Pseudocodigo/
-│   ├── Ejercicio_01_NumeroNatural.txt
-│   ├── Ejercicio_02_Intervalo.txt
-│   ├── Ejercicio_03_TresIntentos.txt
-│   ├── Ejercicio_04_ContarCifras.txt
-│   ├── Ejercicio_05_Autenticacion.txt
-│   ├── Ejercicio_06_ClubPadel.txt
-│   ├── Ejercicio_07_ClasificarNumeros.txt
-│   ├── Ejercicio_08_Triangulo.txt
-│   ├── Ampliacion_Binario.txt
-│   └── Ampliacion_ValidarFecha.txt
-│
-├── Diagramas/
-│   ├── Diagrama_01_NumeroNatural.png
-│   ├── Diagrama_03_TresIntentos.png
-│   ├── Diagrama_05_Autenticacion.png
-│   ├── Diagrama_06_ClubPadel.png
-│   └── Diagrama_07_ClasificarNumeros.png
-│
-└── Documentos/
-    └── Practica_Original.pdf
-```
-
----
 
 ## 🛠️ Herramientas utilizadas
 
